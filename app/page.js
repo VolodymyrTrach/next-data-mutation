@@ -8,6 +8,11 @@ async function LatestPosts() {
   return <Posts posts={latestPosts} />;
 }
 
+export const metadata = {
+  title: 'Home - Next Data Mutation',
+  description: 'A Next.js app demonstrating data mutations with optimistic UI updates.',
+};
+
 export default async function Home() {
   return (
     <>
